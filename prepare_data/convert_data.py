@@ -6,7 +6,7 @@ from pathlib import Path
 import tifffile
 import numpy as np
 
-src_dir = Path("/home/xgupke/Documents/projects/DeepPI-EM/data/test/input")
+src_dir = Path("data/test/input")
 dst_dir = src_dir
 
 dst_dir.mkdir(parents=True, exist_ok=True)

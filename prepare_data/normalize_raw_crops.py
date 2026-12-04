@@ -3,8 +3,8 @@ from pathlib import Path
 import numpy as np
 from tifffile import imread, imwrite
 
-src_dir = Path("/home/xgupke/Documents/projects/DeepPI-EM/data_Mut1_Section6_Align/raw")
-dst_dir = Path("/home/xgupke/Documents/projects/DeepPI-EM/data_Mut1_Section6_Align/norm")
+src_dir = Path("data/raw")
+dst_dir = Path("data/normalized")
 
 dst_dir.mkdir(parents=True, exist_ok=True)
 

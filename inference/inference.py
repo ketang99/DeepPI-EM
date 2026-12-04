@@ -14,7 +14,7 @@ from config import device, TEST_MODEL_PATH
 # -----------------------------
 # Paths/settings
 # -----------------------------
-src_dir = Path("/home/xgupke/Documents/projects/DeepPI-EM/data_Mut_Ctrl/test/input")
+src_dir = Path("data/test/input") # Path to the directory containing input images for inference, not the masks.
 labels_dir = src_dir.parent / "target"
 
 labels_dir.mkdir(parents=True, exist_ok=True)

@@ -3,14 +3,14 @@ import os
 from train_validate import train_and_validate
 from dataset import train_dataloader, val_dataloader
 from model import initialize_model
-from config import device, NUM_EPOCHS, LEARNING_RATE, WEIGHT_DECAY, RESUME_TRAINING, SAVE_DIR
+from config import device, NUM_EPOCHS, LEARNING_RATE, WEIGHT_DECAY, RESUME_TRAINING, SAVE_DIR, TRAIN_MODEL_PATH
 
 print(f"Using device: {device}")
 
 # --- 1. Initialization ---
 model = initialize_model()
 
-checkpoint_path = "/home/xgupke/Documents/projects/DeepPI-EM/models/pretrained_deepPI_skeletalMuscle_deploy.pth"
+checkpoint_path = TRAIN_MODEL_PATH
 
 checkpoint = torch.load(checkpoint_path, map_location=device)
 state_dict = checkpoint["state_dict"]

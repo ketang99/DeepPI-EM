@@ -5,12 +5,12 @@ from tifffile import imread, imwrite
 
 
 # Input root
-src_root = Path("/mnt/HIVE-EM/Thomas Gerner/exports/Training_Data/rafa-masks")
+src_root = Path("data/source")
 src_images = src_root / "images"
 src_masks = src_root / "masks"
 
 # Output root
-dst_root = Path("/home/xgupke/Documents/projects/DeepPI-EM/data_Mut_Ctrl")
+dst_root = Path("data/prepared")
 dst_norm = dst_root / "input"
 dst_labels = dst_root / "target"
 

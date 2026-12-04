@@ -2,7 +2,7 @@
 # import numpy as np
 # import tifffile
 
-# img_dir = Path("/home/xgupke/Documents/projects/DeepPI-EM/data/train/input")
+# img_dir = Path("data/train/input")
 
 # for path in sorted(img_dir.glob("*.tif")):
 
@@ -30,7 +30,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-img_dir = Path("/home/xgupke/Documents/projects/DeepPI-EM/data/train/target")
+img_dir = Path("data/train/target")
 print(list(img_dir.glob("*.tif")))
 
 for path in sorted(img_dir.glob("*.png")):

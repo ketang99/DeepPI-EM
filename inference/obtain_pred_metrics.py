@@ -9,8 +9,8 @@ from PIL import Image
 # Paths
 # --------------------------------------------------
 
-gt_dir = Path("/home/xgupke/Documents/projects/DeepPI-EM/data_Mut_Ctrl/test/target")
-pred_dir = Path("/home/xgupke/Documents/projects/DeepPI-EM/runs/mito_mut_ctrl/test_results_7030")
+gt_dir = Path("data/test/target")
+pred_dir = Path("runs/experiment/test_results")
 
 individual_csv = pred_dir / "image_mask_metrics.csv"
 class_csv = pred_dir / "class_cumulative_metrics.csv"

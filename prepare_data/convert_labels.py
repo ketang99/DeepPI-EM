@@ -3,7 +3,7 @@ import numpy as np
 import tifffile
 from PIL import Image
 
-src_dir = Path("/home/xgupke/Documents/projects/DeepPI-EM/data/test/target")
+src_dir = Path("data/test/target")
 dst_dir = src_dir
 
 dst_dir.mkdir(parents=True, exist_ok=True)
